@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collinks Solar | Lithium Batteries, Hybrid Inverters and Solar Installation in Lagos</title>
+<meta name="description" content="Collinks Solar at Alaba International Market, Ojo, Lagos. Genuine LiFePO4 lithium batteries, hybrid inverters and solar panels with nationwide delivery and installation.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sunbolt" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="24" cy="24" r="11"/>
+      <path d="M24 3v5M24 40v5M3 24h5M40 24h5M9.2 9.2l3.5 3.5M35.3 35.3l3.5 3.5M9.2 38.8l3.5-3.5M35.3 12.7l3.5-3.5"/>
+    </g>
+    <path d="M26.5 14 18 25.5h5.5L21.5 34 30 22.5h-5.5z" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Collinks Solar home">
+      <svg class="brand-mark" aria-hidden="true"><use href="#sunbolt"/></svg>
+      <span class="brand-text">COLLINKS<b>SOLAR</b></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#bundles">Solar Bundles</a>
+      <a href="#calculator">Load Calculator</a>
+      <a href="#why">Why Collinks</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-wa btn-sm" href="https://wa.me/2348133175225" target="_blank" rel="noopener">WhatsApp Order: 0813 317 5225</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="badge">Alaba International Market's Trusted Solar Hub &bull; Nationwide Delivery &amp; Installation</p>
+        <h1>End NEPA &amp; Fuel Generator Stress With 24/7 Clean Solar Power.</h1>
+        <p class="lead">Genuine LiFePO4 Lithium Batteries, Hybrid Inverters, and Monocrystalline Solar Panels installed cleanly across Lagos and all 36 states.</p>
+        <div class="actions">
+          <a class="btn" href="#calculator">Calculate My Solar Size</a>
+          <a class="btn btn-ghost" href="#bundles">Browse Ready Bundles</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 380" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <g class="sun"><use href="#sunbolt" x="130" y="0" width="160" height="160"/></g>
+          <g transform="translate(70 215) skewX(-18)" class="panel">
+            <rect x="0" y="0" width="290" height="140" rx="6"/>
+            <path d="M48 0v140M96 0v140M144 0v140M192 0v140M240 0v140M0 35h290M0 70h290M0 105h290"/>
+          </g>
+          <path class="stand" d="M215 355v20M150 375h130"/>
+        </svg>
+      </div>
+    </div>
+    <div class="band" aria-hidden="true"></div>
+  </section>
+
+  <section class="section alt" id="calculator">
+    <div class="wrap">
+      <h2>Solar load &amp; inverter calculator</h2>
+      <p class="sub">Add the appliances you want to run. We total the load and recommend an inverter and lithium battery size.</p>
+
+      <div class="calc-grid">
+        <div class="panel">
+          <ul class="appliances" id="appliances"></ul>
+          <button type="button" class="reset" id="reset">Clear all</button>
+        </div>
+
+        <aside class="panel result" aria-live="polite" aria-label="Your solar estimate">
+          <h3>Your estimate</h3>
+          <dl class="metrics">
+            <div><dt>Total running load</dt><dd id="r-watts">0 W</dd></div>
+            <div><dt>Recommended inverter</dt><dd id="r-inverter">Add appliances</dd></div>
+            <div><dt>Recommended lithium battery</dt><dd id="r-battery">Add appliances</dd></div>
+          </dl>
+          <p class="match" id="r-match" hidden></p>
+          <a class="btn btn-wa" id="wa-calc" href="#" aria-disabled="true" target="_blank" rel="noopener">Send My Load Estimate to Collinks Solar on WhatsApp</a>
+          <p class="note">This is a sizing guide based on running watts. Motors such as ACs and pumps draw extra at start-up, and battery size depends on how many hours you need backup. We confirm the final system with you on WhatsApp.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="bundles">
+    <div class="wrap">
+      <h2>Popular solar &amp; inverter bundles</h2>
+      <p class="sub">Ready-made systems for homes, offices and shops. Tap a bundle to order on WhatsApp.</p>
+
+      <div class="filters" role="group" aria-label="Filter bundles">
+        <button class="chip active" data-filter="all" aria-pressed="true">All Bundles</button>
+        <button class="chip" data-filter="home" aria-pressed="false">Home Starter</button>
+        <button class="chip" data-filter="heavy" aria-pressed="false">Heavy Duty / AC</button>
+        <button class="chip" data-filter="batteries" aria-pressed="false">Batteries Only</button>
+      </div>
+
+      <div class="bundles" id="bundles-grid">
+        <article class="bundle" data-cat="home">
+          <h3>1.5kVA Basic Home &amp; Office Backup</h3>
+          <p class="powers">Powers TVs, fans, bulbs, laptops &amp; Wi-Fi.</p>
+          <ul class="incl"><li>1.5kVA Inverter</li><li>Tubular/Lithium option</li><li>Solar Panels</li></ul>
+          <button type="button" class="btn btn-wa" data-bundle="1.5kVA Basic Home & Office Backup">Order Bundle on WhatsApp</button>
+        </article>
+        <article class="bundle" data-cat="home">
+          <h3>3.5kVA / 5kWh Lithium Smart Home Bundle</h3>
+          <p class="powers">Powers freezer, TVs, fans, lighting &amp; home office 24/7.</p>
+          <ul class="incl"><li>3.5kVA Hybrid Inverter</li><li>5kWh LiFePO4 Lithium Battery</li><li>Solar Panels</li></ul>
+          <button type="button" class="btn btn-wa" data-bundle="3.5kVA / 5kWh Lithium Smart Home Bundle">Order Bundle on WhatsApp</button>
+        </article>
+        <article class="bundle" data-cat="heavy">
+          <h3>5kVA / 10kWh Hybrid Executive Bundle</h3>
+          <p class="powers">Powers 1.5HP Inverter AC, deep freezer, pumping machine &amp; full apartment.</p>
+          <ul class="incl"><li>5kVA Hybrid Inverter</li><li>10kWh LiFePO4 Lithium Battery</li><li>Solar Panels</li></ul>
+          <button type="button" class="btn btn-wa" data-bundle="5kVA / 10kWh Hybrid Executive Bundle">Order Bundle on WhatsApp</button>
+        </article>
+        <article class="bundle" data-cat="heavy">
+          <h3>12kVA Heavy-Duty Commercial &amp; Duplex System</h3>
+          <p class="powers">Powers multiple ACs, cold rooms, office equipment &amp; full duplexes.</p>
+          <ul class="incl"><li>12kVA Hybrid Inverter</li><li>Lithium Battery Bank</li><li>Solar Panel Array</li></ul>
+          <button type="button" class="btn btn-wa" data-bundle="12kVA Heavy-Duty Commercial & Duplex System">Order Bundle on WhatsApp</button>
+        </article>
+
+        <article class="bundle empty" id="empty-state" hidden>
+          <h3>Lithium batteries only</h3>
+          <p class="powers">Already have an inverter? Tell us your inverter size and the battery capacity you want, and we will quote genuine LiFePO4 batteries.</p>
+          <button type="button" class="btn btn-wa" data-bundle="Lithium Battery Only (please advise on sizes and prices)">Ask About Batteries on WhatsApp</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="why">
+    <div class="wrap">
+      <h2>Why Nigerians buy from Collinks Solar</h2>
+      <div class="pillars">
+        <article class="pillar">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v12H3zM3 11h18M7 15h3"/></svg>
+          <h3>Direct Alaba Importer Pricing</h3>
+          <p>Zero middleman markups on genuine grade-A lithium batteries &amp; hybrid inverters.</p>
+        </article>
+        <article class="pillar">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 12 2 2 4-4M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg>
+          <h3>Certified Nationwide Installation</h3>
+          <p>Neat conduit wiring and roof mounting in Lagos, Abuja, Port Harcourt &amp; nationwide.</p>
+        </article>
+        <article class="pillar">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1M4 13h3v5H4zM17 13h3v5h-3zM20 18a4 4 0 0 1-4 4h-3"/></svg>
+          <h3>Solid Warranty &amp; After-Sales Support</h3>
+          <p>Verified manufacturer warranty with direct technical support from Collins &amp; team.</p>
+        </article>
+        <article class="pillar">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h12v10H2zM14 10h5l3 3v4h-8zM6 20a1.5 1.5 0 1 0 0-.01M18 20a1.5 1.5 0 1 0 0-.01"/></svg>
+          <h3>Fast Waybill &amp; Same-Day Lagos Dispatch</h3>
+          <p>Walk into Shop F379 Alaba or order remotely with video verification before dispatch.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Visit or contact Collinks Solar</h2>
+        <p class="sub">Founded by Collins Nnametu. Walk into the showroom or message us to order.</p>
+        <dl class="details">
+          <dt>Showroom</dt>
+          <dd>Shop F379, F-Line, Alaba International Market,<br>Ojo, Lagos, Nigeria</dd>
+          <dt>Call &amp; WhatsApp</dt>
+          <dd><a href="tel:+2348133175225">+234 813 317 5225</a> (0813 317 5225)</dd>
+          <dt>Social</dt>
+          <dd>
+            <a href="https://www.instagram.com/collinks_solar" target="_blank" rel="noopener">Instagram @collinks_solar</a><br>
+            <a href="https://www.tiktok.com/@collinks_solar" target="_blank" rel="noopener">TikTok @collinks_solar</a>
+          </dd>
+          <dt>Working hours</dt>
+          <dd>Monday to Saturday: 8:00 AM to 6:00 PM</dd>
+        </dl>
+      </div>
+      <div class="cta-box">
+        <svg class="cta-mark" aria-hidden="true"><use href="#sunbolt"/></svg>
+        <h3>Not sure what size you need?</h3>
+        <p>Use the calculator, or send us your appliance list and we will recommend the right system.</p>
+        <div class="actions">
+          <a class="btn" href="#calculator">Calculate My Solar Size</a>
+          <a class="btn btn-wa" href="https://wa.me/2348133175225" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>&copy; <span id="year">2026</span> Collinks Solar. All rights reserved.</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
