@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#ECE6DA"/>
+  <rect x="60" y="60" width="680" height="400" rx="16" fill="#FAF7F2" stroke="#0F4C5C" stroke-opacity="0.15" stroke-width="2"/>
+  <path d="M240 330V220C240 203.431 253.431 190 270 190H530C546.569 190 560 203.431 560 220V330" stroke="#0F4C5C" stroke-width="8" stroke-linecap="round"/>
+  <rect x="210" y="290" width="380" height="75" rx="12" fill="#0F4C5C" fill-opacity="0.12" stroke="#0F4C5C" stroke-width="6"/>
+  <rect x="275" y="235" width="110" height="45" rx="10" fill="#E36414" fill-opacity="0.25" stroke="#E36414" stroke-width="4"/>
+  <rect x="415" y="235" width="110" height="45" rx="10" fill="#E36414" fill-opacity="0.25" stroke="#E36414" stroke-width="4"/>
+  <text x="400" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#0F4C5C">Paint House Hotel Classic</text>
+</svg>
+

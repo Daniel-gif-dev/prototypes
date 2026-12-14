@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#14213D">
+  <title>Grand Emperor Hotels | Website Prototype</title>
+  <meta name="description" content="Grand Emperor Hotels in Lekki Phase 1, Lagos, Nigeria. Comfortable Deluxe and Double rooms near Elf Bus Stop on Akinyemi Avenue.">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Grand Emperor Hotels | Website Prototype">
+  <meta property="og:description" content="A comfortable, affordable stay in the heart of Lekki Phase 1, Lagos.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Grand Emperor Hotels Home">
+        <img class="brand-mark" src="./assets/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-text">
+          <span class="brand-name" id="header-brand-name">Grand Emperor Hotels</span>
+          <span class="brand-sub" id="header-brand-city">Lekki Phase 1, Lagos</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation" id="desktop-nav"></nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn-accent btn-sm header-whatsapp"
+          id="header-whatsapp-btn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+          <span>Chat on WhatsApp</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <nav class="mobile-nav" aria-label="Mobile Navigation" id="mobile-nav"></nav>
+        <div class="mobile-menu-meta">
+          <p class="mobile-hours" id="mobile-phone"></p>
+          <a
+            class="btn btn-accent btn-block"
+            id="mobile-whatsapp-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero-media">
+        <img
+          id="hero-image"
+          src=""
+          alt=""
+          class="hero-bg-img"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow-wrap">
+          <span class="hero-eyebrow" id="hero-eyebrow"></span>
+          <span class="confirm-badge confirm-badge--light" id="hero-room-count"></span>
+        </div>
+        <h1 class="hero-title" id="hero-headline"></h1>
+        <p class="hero-subtitle" id="hero-subheadline"></p>
+        <div class="hero-actions">
+          <a
+            class="btn btn-accent btn-lg"
+            id="hero-whatsapp-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+            <span id="hero-primary-label">Book on WhatsApp</span>
+          </a>
+          <a class="btn btn-outline-light btn-lg" id="hero-rooms-btn" href="#rooms">
+            <span id="hero-secondary-label">View Rooms</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Trust Bar -->
+    <section class="trust-bar" aria-label="Hotel Highlights">
+      <div class="container">
+        <ul class="trust-grid" id="trust-grid"></ul>
+      </div>
+    </section>
+
+    <!-- 4. Rooms Section -->
+    <section class="section" id="rooms" aria-labelledby="rooms-title">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <p class="section-eyebrow" id="rooms-eyebrow"></p>
+            <h2 class="section-title" id="rooms-title"></h2>
+            <p class="section-subtitle" id="rooms-subtitle"></p>
+          </div>
+          <div class="section-meta-pill" id="rooms-capacity-pill"></div>
+        </div>
+
+        <div class="rooms-grid" id="rooms-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Amenities Section -->
+    <section class="section section--alt" id="amenities" aria-labelledby="amenities-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="amenities-eyebrow"></p>
+          <h2 class="section-title" id="amenities-title"></h2>
+          <p class="section-subtitle" id="amenities-subtitle"></p>
+        </div>
+
+        <div class="amenities-grid" id="amenities-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. How Booking Works -->
+    <section class="section" id="booking-steps" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="steps-eyebrow"></p>
+          <h2 class="section-title" id="steps-title"></h2>
+          <p class="section-subtitle" id="steps-subtitle"></p>
+        </div>
+
+        <ol class="steps-grid" id="steps-grid"></ol>
+      </div>
+    </section>
+
+    <!-- 7. Contact Us Section -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-info">
+            <p class="section-eyebrow" id="contact-eyebrow"></p>
+            <h2 class="section-title" id="contact-title"></h2>
+            <p class="contact-whatsapp-prompt" id="contact-whatsapp-prompt"></p>
+
+            <dl class="contact-list" id="contact-details"></dl>
+          </div>
+
+          <div class="contact-actions">
+            <a
+              class="btn btn-accent btn-lg btn-block"
+              id="contact-whatsapp-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+              <span id="contact-whatsapp-label">Message Us on WhatsApp</span>
+            </a>
+            <a class="btn btn-primary btn-lg btn-block" id="contact-call-btn" href="#">
+              <span class="btn-icon" aria-hidden="true" data-icon="phone"></span>
+              <span>Call +234 906 918 0163</span>
+            </a>
+            <a
+              class="btn btn-outline-primary btn-lg btn-block"
+              id="contact-maps-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="btn-icon" aria-hidden="true" data-icon="pin"></span>
+              <span>Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Testimonials (Placeholders Only) -->
+    <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="testimonials-eyebrow"></p>
+          <h2 class="section-title" id="testimonials-title"></h2>
+          <p class="section-subtitle" id="testimonials-subtitle"></p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Booking Enquiry Form -->
+    <section class="section section--alt" id="booking-enquiry" aria-labelledby="enquiry-title">
+      <div class="container">
+        <div class="form-panel reveal">
+          <div class="section-header form-header">
+            <p class="section-eyebrow" id="enquiry-eyebrow"></p>
+            <h2 class="section-title" id="enquiry-title"></h2>
+            <p class="section-subtitle" id="enquiry-subtitle"></p>
+          </div>
+
+          <form class="enquiry-form" id="enquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="guest-name">Your Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="guest-name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="e.g. Ngozi Okafor"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="guest-phone">Phone / WhatsApp Number <span aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="guest-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="e.g. +234 800 000 0000"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="check-in">Check-in Date <span aria-hidden="true">*</span></label>
+                <input type="date" id="check-in" name="checkIn" required>
+              </div>
+
+              <div class="form-field">
+                <label for="check-out">Check-out Date <span aria-hidden="true">*</span></label>
+                <input type="date" id="check-out" name="checkOut" required>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-count">Number of Guests</label>
+                <select id="guest-count" name="guests"></select>
+              </div>
+
+              <div class="form-field">
+                <label for="room-type">Room Type</label>
+                <select id="room-type" name="roomType"></select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="guest-message">Message or Special Requests</label>
+                <textarea
+                  id="guest-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Expected arrival time or questions about your stay..."
+                ></textarea>
+              </div>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg" id="form-submit-btn">
+                Send Booking Enquiry
+              </button>
+              <a
+                class="btn btn-accent btn-lg"
+                id="form-whatsapp-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+                <span>Chat on WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand brand--footer">
+            <img class="brand-mark" src="./assets/favicon.svg" alt="" width="34" height="34">
+            <span class="brand-name" id="footer-business-name">Grand Emperor Hotels</span>
+          </div>
+          <p class="footer-tagline" id="footer-tagline"></p>
+          <p class="footer-disclaimer" id="footer-disclaimer"></p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links" id="footer-nav"></ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact" id="footer-contact"></ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p id="footer-copyright"></p>
+        <p class="footer-prototype-note" id="footer-prototype-note">Website prototype by Sulien Web</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 11. Floating WhatsApp Button -->
+  <a
+    class="floating-whatsapp"
+    id="floating-whatsapp"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Grand Emperor Hotels on WhatsApp"
+  >
+    <span class="floating-whatsapp-icon" aria-hidden="true" data-icon="whatsapp"></span>
+    <span class="floating-whatsapp-label" id="floating-whatsapp-label">WhatsApp</span>
+  </a>
+
+  <script src="./config.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
+

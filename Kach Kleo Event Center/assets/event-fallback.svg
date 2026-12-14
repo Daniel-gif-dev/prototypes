@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F4ECDC"/>
+  <rect x="48" y="48" width="704" height="424" rx="18" fill="#FFFBF2" stroke="#4B2E83" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M220 340V235C220 182.533 300.589 140 400 140C499.411 140 580 182.533 580 235V340" stroke="#4B2E83" stroke-width="7" stroke-linecap="round"/>
+  <path d="M290 340V255C290 218.549 339.249 189 400 189C460.751 189 510 218.549 510 255V340" stroke="#D4A24C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="180" y1="340" x2="620" y2="340" stroke="#4B2E83" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#4B2E83">Kach Kleo Event Centre</text>
+</svg>
+

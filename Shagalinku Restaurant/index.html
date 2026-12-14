@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#7A2E1D">
+  <title>Shagalinku Restaurant | Website Prototype</title>
+  <meta name="description" content="Shagalinku Restaurant serving Northern Nigerian dishes in Garki, Abuja. Open every day from 8:30 AM to 10:00 PM at 559C Kapital Rd.">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Shagalinku Restaurant | Website Prototype">
+  <meta property="og:description" content="Authentic Northern Nigerian food in Garki, Abuja. Open every day from 8:30 AM to 10:00 PM.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Shagalinku Restaurant Home">
+        <img class="brand-mark" src="./assets/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-text">
+          <span class="brand-name" id="header-brand-name">Shagalinku Restaurant</span>
+          <span class="brand-sub" id="header-brand-city">Garki, Abuja</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation" id="desktop-nav"></nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn-accent btn-sm header-whatsapp"
+          id="header-whatsapp-btn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+          <span>Order on WhatsApp</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <nav class="mobile-nav" aria-label="Mobile Navigation" id="mobile-nav"></nav>
+        <div class="mobile-menu-meta">
+          <p class="mobile-hours" id="mobile-hours"></p>
+          <a
+            class="btn btn-accent btn-block"
+            id="mobile-whatsapp-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+            <span>Order on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero-media">
+        <img
+          id="hero-image"
+          src=""
+          alt=""
+          class="hero-bg-img"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow-wrap">
+          <span class="hero-eyebrow" id="hero-eyebrow"></span>
+        </div>
+        <h1 class="hero-title" id="hero-headline"></h1>
+        <p class="hero-subtitle" id="hero-subheadline"></p>
+        <div class="hero-actions">
+          <a
+            class="btn btn-accent btn-lg"
+            id="hero-whatsapp-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+            <span id="hero-primary-label">Order on WhatsApp</span>
+          </a>
+          <a class="btn btn-outline-light btn-lg" id="hero-menu-btn" href="#menu">
+            <span id="hero-secondary-label">See the Menu</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Trust Bar -->
+    <section class="trust-bar" aria-label="Restaurant Highlights">
+      <div class="container">
+        <ul class="trust-grid" id="trust-grid"></ul>
+      </div>
+    </section>
+
+    <!-- 4. Menu Highlights -->
+    <section class="section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="menu-eyebrow"></p>
+          <h2 class="section-title" id="menu-title"></h2>
+          <p class="section-subtitle" id="menu-subtitle"></p>
+        </div>
+
+        <div class="menu-filters" id="menu-filters" role="group" aria-label="Filter dishes by category"></div>
+
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Why Choose Us -->
+    <section class="section section--alt" id="why-us" aria-labelledby="why-us-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="why-us-eyebrow"></p>
+          <h2 class="section-title" id="why-us-title"></h2>
+          <p class="section-subtitle" id="why-us-subtitle"></p>
+        </div>
+
+        <div class="why-grid" id="why-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. How Ordering Works -->
+    <section class="section" id="ordering-steps" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="steps-eyebrow"></p>
+          <h2 class="section-title" id="steps-title"></h2>
+          <p class="section-subtitle" id="steps-subtitle"></p>
+        </div>
+
+        <ol class="steps-grid" id="steps-grid"></ol>
+      </div>
+    </section>
+
+    <!-- 7. Visit Us -->
+    <section class="section section--alt" id="visit-us" aria-labelledby="visit-title">
+      <div class="container">
+        <div class="visit-card reveal">
+          <div class="visit-info">
+            <p class="section-eyebrow">Visit Us in Garki</p>
+            <h2 class="section-title" id="visit-title">Shagalinku Restaurant</h2>
+            <p class="visit-lead" id="visit-type"></p>
+
+            <dl class="contact-list" id="visit-details"></dl>
+          </div>
+
+          <div class="visit-actions">
+            <a
+              class="btn btn-primary btn-lg btn-block"
+              id="visit-maps-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="btn-icon" aria-hidden="true" data-icon="pin"></span>
+              <span>Open in Google Maps</span>
+            </a>
+            <a class="btn btn-outline-primary btn-lg btn-block" id="visit-call-btn" href="#">
+              <span class="btn-icon" aria-hidden="true" data-icon="phone"></span>
+              <span>Call +234 808 504 1701</span>
+            </a>
+            <a
+              class="btn btn-accent btn-lg btn-block"
+              id="visit-whatsapp-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+              <span>Message on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Testimonials (Placeholders Only) -->
+    <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="testimonials-eyebrow"></p>
+          <h2 class="section-title" id="testimonials-title"></h2>
+          <p class="section-subtitle" id="testimonials-subtitle"></p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Order or Enquiry Form -->
+    <section class="section section--alt" id="order-form" aria-labelledby="order-form-title">
+      <div class="container">
+        <div class="form-panel reveal">
+          <div class="section-header form-header">
+            <p class="section-eyebrow" id="order-form-eyebrow"></p>
+            <h2 class="section-title" id="order-form-title"></h2>
+            <p class="section-subtitle" id="order-form-subtitle"></p>
+          </div>
+
+          <form class="enquiry-form" id="enquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="customer-name">Your Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="e.g. Ibrahim Musa"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="customer-phone">Phone / WhatsApp Number <span aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="customer-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="e.g. +234 800 000 0000"
+                  required
+                >
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="order-type">Order Type <span aria-hidden="true">*</span></label>
+                <select id="order-type" name="orderType" required></select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label for="order-message">Your Order or Enquiry <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="order-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Let us know the dishes, pickup/dine-in time, or event catering details..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg" id="form-submit-btn">
+                Send Order / Enquiry
+              </button>
+              <a
+                class="btn btn-accent btn-lg"
+                id="form-whatsapp-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="btn-icon" aria-hidden="true" data-icon="whatsapp"></span>
+                <span>Order Directly on WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand brand--footer">
+            <img class="brand-mark" src="./assets/favicon.svg" alt="" width="34" height="34">
+            <span class="brand-name" id="footer-business-name">Shagalinku Restaurant</span>
+          </div>
+          <p class="footer-tagline" id="footer-tagline"></p>
+          <p class="footer-disclaimer" id="footer-disclaimer"></p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links" id="footer-nav"></ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact &amp; Hours</h3>
+          <ul class="footer-contact" id="footer-contact"></ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p id="footer-copyright"></p>
+        <p class="footer-prototype-note" id="footer-prototype-note">Website prototype by Sulien Web</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 11. Floating WhatsApp Button -->
+  <a
+    class="floating-whatsapp"
+    id="floating-whatsapp"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Order from Shagalinku Restaurant on WhatsApp"
+  >
+    <span class="floating-whatsapp-icon" aria-hidden="true" data-icon="whatsapp"></span>
+    <span class="floating-whatsapp-label" id="floating-whatsapp-label">WhatsApp</span>
+  </a>
+
+  <script src="./config.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
+

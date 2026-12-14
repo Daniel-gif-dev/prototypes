@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#EAE3D8"/>
+  <rect x="48" y="48" width="704" height="424" rx="16" fill="#F6F2EC" stroke="#1E1E24" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="220" y="210" width="360" height="130" rx="12" stroke="#1E1E24" stroke-width="6"/>
+  <path d="M265 210V182C265 170.954 273.954 162 285 162H515C526.046 162 535 170.954 535 182V210" stroke="#C77D4A" stroke-width="6"/>
+  <rect x="285" y="232" width="100" height="42" rx="8" fill="#C77D4A" fill-opacity="0.22" stroke="#C77D4A" stroke-width="4"/>
+  <rect x="415" y="232" width="100" height="42" rx="8" fill="#C77D4A" fill-opacity="0.22" stroke="#C77D4A" stroke-width="4"/>
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#1E1E24">House X · Abuja</text>
+</svg>
+

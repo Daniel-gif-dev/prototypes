@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" fill="#F2E7D5"/>
+  <rect x="48" y="48" width="704" height="424" rx="18" fill="#FBF5EA" stroke="#7A2E1D" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="400" cy="240" r="105" stroke="#7A2E1D" stroke-width="7"/>
+  <circle cx="400" cy="240" r="68" stroke="#E0A526" stroke-width="5" stroke-dasharray="10 8"/>
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#7A2E1D">Shagalinku Restaurant · Garki</text>
+</svg>
+
